@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Cryptography</title>
+    <link rel="icon" type="image/png" href="photos/cryptography.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+     <link rel="stylesheet" href="home_styles.css">
+</head>
+<body>
+    <header>
+        <h1 data-i18n="title">Cryptography</h1>
+    </header>
+    <nav>
+        <a href="#" onclick="showSection('home')" data-i18n="nav.home">Home</a>
+        <a href="#" onclick="showSection('hash')" data-i18n="nav.hashing">Hashing</a>
+        <a href="#" onclick="showSection('encrypt')" data-i18n="nav.encryption">Encryption</a>
+        <a href="#" onclick="showSection('encode')" data-i18n="nav.encoding">Encoding</a>
+    </nav>
+    <div class="main-container">
+        <!--Home page-->
+        <section id="home" class="section active">
+            <h2 data-i18n="home.title">🏠 Home Page – Introduction to Cryptography</h2>
+            <h3 data-i18n="home.what_is">What is Cryptography?</h3>
+            <p data-i18n="home.description"><b>Cryptography</b> is the practice of protecting information by transforming it 
+                into a secure format. It ensures data confidentiality, integrity, and authenticity. 
+                On this website, you'll learn about three key concepts in cryptography:
+            </p>
+            <div>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/5jpgMXt1Z9Y?si=slmgPwS2ws2pCFb2" 
+                title="YouTube video player" frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <ul>
+                <li data-i18n="home.hashing_desc"><b>Hashing:</b> Transforming data into a fixed-size string that cannot be reversed.</li>
+                <li data-i18n="home.encryption_desc"><b>Encryption:</b> Converting data into unreadable form so that only authorized users can read it.</li>
+                <li data-i18n="home.encoding_desc"><b>Encoding:</b> Transforming data into another format to make it safely transferable.</li>
+            </ul><hr>
+            <div class="table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th data-i18n="table.feature">Feature</th>
+                            <th data-i18n="table.hashing">Hashing</th>
+                            <th data-i18n="table.encoding">Encoding</th>
+                            <th data-i18n="table.encryption">Encryption</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-i18n="table.purpose">Purpose</td>
+                            <td data-i18n="table.purpose_hashing">Data integrity check</td>
+                            <td data-i18n="table.purpose_encoding">Data formatting</td>
+                            <td data-i18n="table.purpose_encryption">Data confidentiality</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="table.reversible">Reversible</td>
+                            <td data-i18n="table.reversible_hashing">❌ No (one-way)</td>
+                            <td data-i18n="table.reversible_encoding">✅ Yes</td>
+                            <td data-i18n="table.reversible_encryption">✅ Yes (with correct key)</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="table.secure">Secure?</td>
+                            <td data-i18n="table.secure_hashing">✅ Yes (for security)</td>
+                            <td data-i18n="table.secure_encoding">❌ No</td>
+                            <td data-i18n="table.secure_encryption">✅ Yes (with strong algorithm)</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="table.common_use">Common Use</td>
+                            <td data-i18n="table.common_use_hashing">Password storage, blockchain</td>
+                            <td data-i18n="table.common_use_encoding">URL, Base64, data transmission</td>
+                            <td data-i18n="table.common_use_encryption">Secure messaging, data at rest</td>
+                        </tr>
+                        <tr>
+                            <td data-i18n="table.example">Example</td>
+                            <td data-i18n="table.example_hashing">SHA-256, MD5</td>
+                            <td data-i18n="table.example_encoding">Base64, URL encoding</td>
+                            <td data-i18n="table.example_encryption">AES, RSA</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <hr>
+            <ul data-i18n="home.core_objectives"><b>Core Objectives of Cryptography:</b>
+                <li data-i18n="home.confidentiality"><b>Confidentiality</b> – Preventing unauthorized access to information.</li>
+                <li data-i18n="home.integrity"><b>Integrity</b> – Ensuring the information is not changed.</li>
+                <li data-i18n="home.authentication"><b>Authentication</b> – Verifying the identity of the source.</li>
+                <li data-i18n="home.non_repudiation"><b>Non-repudiation</b> – Proving that a sender sent the message.</li>
+            </ul><hr>
+            <ul data-i18n="home.applications"><b>Real-world Applications:</b>
+                <li data-i18n="home.app1">Online banking and payments</li>
+                <li data-i18n="home.app2">Secure messaging (e.g., WhatsApp, Signal)</li>
+                <li data-i18n="home.app3">Email protection</li>
+                <li data-i18n="home.app4">Digital signatures</li>
+                <li data-i18n="home.app5">Blockchain and cryptocurrencies</li>
+            </ul><hr>
+            <ul data-i18n="home.topics"><b>Main Topics You'll Learn:</b>
+                <li data-i18n="home.topic1">🔐 Hashing</li>
+                <li data-i18n="home.topic2">🛡️ Encryption</li>
+                <li data-i18n="home.topic3">🔤 Encoding</li>
+            </ul>
+        </section>
+
+        <!--Hashing-->
+        <section id="hash" class="section">
+            <h2 data-i18n="hashing.title">What is Hashing?</h2>
+            <p data-i18n="hashing.description"><b>Hashing</b> is the process of converting data (text, password, file) into a fixed-length (e.g., 256-bit) unique string using a specific algorithm. 
+            <b>Hash</b> functions are widely used in cryptography, password storage in databases, digital signature systems, and many other fields.</p><br><hr>
+            <div>
+                <ol data-i18n="hashing.algorithms_title"><b>Hashing Algorithms</b>
+                    <li data-i18n="hashing.alg1">MD5 -> Message-Digest Algorithm 5</li>
+                    <li data-i18n="hashing.alg2">SHA-1 -> Secure Hash Algorithm 1</li>
+                    <li data-i18n="hashing.alg3">SHA-256 -> Secure Hash Algorithm 256</li>
+                    <li data-i18n="hashing.alg4">SHA-512 -> Secure Hash Algorithm 512</li>
+                </ol><hr>
+            </div>
+            <div>
+                <h3 data-i18n="hashing.importance_title">Why is Hashing Important?</h3>
+                <ol>
+                    <li data-i18n="hashing.importance1"><b>Password Protection</b>
+                        <ul>
+                            <li data-i18n="hashing.importance1_desc1">Websites don't store user passwords directly; they store hashed versions.</li>
+                            <li data-i18n="hashing.importance1_desc2">During login, the entered password is hashed and compared with the stored hash.</li>
+                        </ul>
+                    </li>
+                    <li data-i18n="hashing.importance2"><b>Data Integrity Verification</b>
+                        <ul>
+                            <li data-i18n="hashing.importance2_desc">The hash of a downloaded file is compared with the original hash to ensure it hasn't been altered.</li>
+                        </ul>
+                    </li>
+                    <li data-i18n="hashing.importance3"><b>Blockchain Technology</b>
+                        <ul>
+                            <li data-i18n="hashing.importance3_desc">Bitcoin and other cryptocurrencies use the SHA-256 algorithm.</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div><hr>
+            <div>
+                <h3 data-i18n="hashing.security_title">Security Notes</h3>
+                <p data-i18n="hashing.security_note">⚠ MD5 and SHA-1 – Can be cracked easily by hackers and should not be used in modern projects.<br>
+                ✅ SHA-256 or SHA-512 – Currently considered secure and recommended.</p>
+                <p data-i18n="hashing.chatbot">If you have more questions 🤖 you can ask the <a href="https://chatgpt.com/" target="_blank">Chat Bot</a>.</p>
+            </div><hr>
+            <div>
+                <p data-i18n="hashing.create_hash">If you want to create a hash 🔐 go to <a href="https://www.browserling.com/" target="_blank">Get Hash</a>.</p> 
+            </div>
+            <div>
+                <p data-i18n="hashing.crack_hash">If you want to crack a hash 🔐 go to <a href="https://crackstation.net/">Crack Hash</a>.</p>
+            </div>
+        </section>
+
+        <!--Encryption-->
+        <section id="encrypt" class="section">
+            <h2 data-i18n="encryption.title">🔐 Encryption – Protecting Data with Keys</h2>
+            <h3 data-i18n="encryption.what_is">What is Encryption?</h3>
+            <p data-i18n="encryption.description"><b>Encryption</b> is the process of converting data into an unreadable format using a special algorithm and key. 
+                Only those with the correct key can decrypt the data and access the original content.
+            </p>
+            <div>
+                <h3 data-i18n="encryption.types_title">🧩 Types of Encryption:</h3>
+                <ol>
+                    <li data-i18n="encryption.type1"><b>Symmetric Encryption</b>
+                        <ul>
+                            <li data-i18n="encryption.type1_desc1">Same key is used for both encryption and decryption.</li>
+                            <li data-i18n="encryption.type1_desc2">Fast but key must be shared securely</li>
+                            <li data-i18n="encryption.type1_examples">Examples: AES (Advanced Encryption Standard), DES</li>
+                        </ul>
+                    </li>
+                    <li data-i18n="encryption.type2"><b>Asymmetric Encryption</b>
+                        <ul>
+                            <li data-i18n="encryption.type2_desc1">Uses a pair: public key (to encrypt) and private key (to decrypt).</li>
+                            <li data-i18n="encryption.type2_desc2">No need to share private key.</li>
+                            <li data-i18n="encryption.type2_examples">Examples: RSA (Rivest–Shamir–Adleman), ECC (Elliptic Curve Cryptography)</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div><hr>
+            <h3 data-i18n="encryption.use_cases">🔐 Use Cases:</h3>
+            <ul>
+                <li data-i18n="encryption.use1">Secure websites (HTTPS)</li>
+                <li data-i18n="encryption.use2">Email encryption (PGP/GPG)</li>
+                <li data-i18n="encryption.use3">Encrypted file storage</li>
+                <li data-i18n="encryption.use4">Secure online communication</li>
+            </ul><hr>
+            <h3 data-i18n="encryption.important_concepts">⚠️ Important Concepts:</h3>
+            <ul>
+                <li data-i18n="encryption.concept1">Key Management: Losing the decryption key means losing the data.</li>
+                <li data-i18n="encryption.concept2">Performance: Symmetric encryption is faster than asymmetric.</li>
+            </ul>
+        </section>
+
+        <!--Encoding-->
+        <section id="encode" class="section">
+            <h2 data-i18n="encoding.title">🔤 Encoding – Data Formatting for Transmission</h2>
+            <h3 data-i18n="encoding.what_is">What is Encoding?</h3>
+            <p data-i18n="encoding.description"><b>Encoding</b> is the process of converting data into a specific format for 
+                efficient transmission or storage. It's not for secrecy, but for 
+                readability and compatibility across systems.
+            </p><hr>
+            <div>
+                <h3 data-i18n="encoding.methods_title">🔄 Common Encoding Methods:</h3>
+                <ol>
+                    <li data-i18n="encoding.method1"><b>Base64 Encoding</b>
+                        <ul>
+                            <li data-i18n="encoding.method1_desc1">Converts binary data to text.</li>
+                            <li data-i18n="encoding.method1_desc2">Common in email attachments, JSON, images in HTML.</li>
+                        </ul>
+                    </li>
+                    <li data-i18n="encoding.method2"><b>URL Encoding</b>
+                        <ul>
+                            <li data-i18n="encoding.method2_desc1">Converts special characters into a format usable in URLs.</li>
+                            <li data-i18n="encoding.method2_desc2">Example: space → %20</li>
+                        </ul>
+                    </li>
+                    <li data-i18n="encoding.method3"><b>HTML Encoding</b>
+                        <ul>
+                            <li data-i18n="encoding.method3_desc1">Escapes characters to safely display them in HTML</li>
+                            <li data-i18n="encoding.method3_desc2">Example: < becomes &lt;</li>
+                        </ul>
+                    </li>
+                    <li data-i18n="encoding.method4"><b>Character Encoding</b>
+                        <ul>
+                            <li data-i18n="encoding.method4_desc1">Translates characters into binary (ASCII, UTF-8, Unicode).</li>
+                            <li data-i18n="encoding.method4_desc2">Supports multilingual content.</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div><hr>
+            <h3 data-i18n="encoding.importance_title">🧠 Why Encoding Is Important:</h3>
+            <ul>
+                <li data-i18n="encoding.importance1">Makes data portable across different systems and platforms.</li>
+                <li data-i18n="encoding.importance2">Ensures compatibility with protocols like HTTP, SMTP.</li>
+                <li data-i18n="encoding.importance3">Prevents data corruption or misinterpretation.</li>
+            </ul><hr>
+            <h3 data-i18n="encoding.note_title">⚠️ Note:</h3>
+            <ul>
+                <li data-i18n="encoding.note1">Encoding is not secure — anyone can reverse it.</li>
+                <li data-i18n="encoding.note2">It should not be used for protecting confidential data.</li>
+            </ul><hr>
+            <ol>
+                <li data-i18n="encoding.tool1_desc">
+                    This website allows you to easily encode and decode text using Base64 format.
+                    <a href="https://www.base64decode.org/" target="_blank">Base64 Encode/Decode</a>
+                </li>
+                <li data-i18n="encoding.tool2_desc">
+                    Use this tool to encode or decode special characters in URLs (e.g., %20 becomes a space).
+                    <a href="https://www.urldecoder.org/" target="_blank">URL Encode/Decode</a>
+                </li>
+            </ol>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="contact-info">
+                <h3 data-i18n="footer.chatbot">Chat Bot</h3>
+                <ul>
+                    <li data-i18n="footer.chatbot_desc">For more questions:🤖<a href="https://chatgpt.com/" target="_blank">Chat Bot</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="language-selector">
+                    <label for="footer-language" data-i18n="footer.language">Language:</label>
+                    <select id="footer-language">
+                        <option value="en">English</option>
+                        <option value="uz">O'zbekcha</option>
+                        <option value="ru">Русский</option>
+                    </select>
+                </div>              
+                <p class="copyright">&copy; <span data-i18n="footer.copyright">2025 Cryptography. All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+            
+    <script src="home_script.js"></script>
+</body>
+</html>
